@@ -1,0 +1,27 @@
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
+
+# default_home:
+#     path: /
+#     controller: App\Controller\DefaultController::home
+# contact:
+#     path: /contact
+#     controller: App\Controller\ContactController::contact
+# mentions:
+#     path: /mentions-legales
+#     controller: App\Controller\MentionsController::mentions
+# CréerArticle:
+#     path: /administration/créerArticle
+#     controller: App\Controller\AdminController::CréerArticle
+# gereruser:
+#     path: /administration/gerer-les-utilisateurs
+#     controller: App\Controller\AdminController::gereruser
+# inscription:
+#     path: /user/inscription
+#     controller: App\Controller\UserController::inscription
+# profiluser:
+#     path: /user/mon-profil
+#     controller: App\Controller\UserController::profiluser

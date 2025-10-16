@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}
+    Inscription    
+{% endblock %}
+{% block page_title %}
+    Inscription
+{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-8 mx-auto">
+             {{ form(form, {'attr': {'novalidate':'novalidate'}}) }}
+        </div>
+    </div>
+{% endblock %}
